@@ -1,0 +1,14 @@
+# API路径
+API_VERSION = "v1"
+API_ROOT = "stim.cxykevin.top"
+API_ROUTE_PREFIX = "/api"
+
+# HTTPS
+ENABLE_HTTPS = False
+
+# 处理路径
+API_PATH_PREFIX = "https://" if ENABLE_HTTPS else "http://"
+API_ROUTE_PREFIX = API_ROUTE_PREFIX if API_ROUTE_PREFIX.startswith("/") else "/"+API_ROUTE_PREFIX
+API_VERSION = API_VERSION if API_VERSION.startswith("/") else "/"+API_VERSION
+API_PATH = API_PATH_PREFIX + API_ROOT + API_ROUTE_PREFIX + API_VERSION
+
